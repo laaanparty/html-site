@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -9,12 +10,14 @@
   <meta name="theme-color" content="#1A40E7">
   <meta property="og:title" content="Мастерская 3D-печати в Москве">
   <meta property="og:description" content="Занятия по 3D-печати для начинающих">
-  <meta property="og:image" content="https://example.com/assets/img/globe.svg">
 </head>
+
 <body>
   <header>
     <a href="#main-content">Перейти к основному содержанию</a>
+
     <h1 style="color: #1A40E7;">Мастерская 3D-печати в Москве</h1>
+
     <nav aria-label="Навигация по сайту">
       <ul>
         <li><a href="index.html">Главная</a></li>
@@ -23,11 +26,75 @@
     </nav>
   </header>
 
-  
   <main id="main-content">
     <section>
       <h2>Как записаться</h2>
-      <p>Запишитесь на двухчасовое занятие — сами напечатаете модель и заберёте её с собой.</p>
+
+      <p>
+        Запишитесь на двухчасовое занятие —
+        сами напечатаете модель и заберёте её с собой.
+      </p>
+
+      <!-- ИЗОБРАЖЕНИЯ -->
+      <h2>Наша мастерская</h2>
+
+      <figure>
+        <img
+          src="assets/img/printer.jpg"
+          alt="3D-принтер в мастерской"
+          width="500"
+        >
+        <figcaption>
+          Современный 3D-принтер для создания различных моделей.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="assets/img/model.jpg"
+          alt="Готовая модель, напечатанная на 3D-принтере"
+          width="500"
+        >
+        <figcaption>
+          Пример готового изделия, созданного с помощью 3D-печати.
+        </figcaption>
+      </figure>
+
+      <!-- ЦИТАТА -->
+      <h2>Почему стоит попробовать 3D-печать?</h2>
+
+      <blockquote>
+        <p>
+          3D-печать позволяет воплощать собственные идеи
+          в реальные предметы и открывает новые возможности
+          для творчества.
+        </p>
+      </blockquote>
+
+      <!-- ВИДЕО -->
+      <h2>Как работает 3D-принтер</h2>
+
+      <video controls width="500">
+        <source src="assets/video/3d-printing.mp4" type="video/mp4">
+        Ваш браузер не поддерживает воспроизведение видео.
+      </video>
+
+      <!-- ВНЕШНЯЯ ССЫЛКА -->
+      <h2>Полезные материалы</h2>
+
+      <p>
+        Узнать больше о технологиях 3D-печати можно на сайте
+        <a
+          href="https://www.prusa3d.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Prusa Research
+        </a>.
+      </p>
+
+      <!-- ТАБЛИЦА -->
+      <h2>Сравнение технологий</h2>
 
       <table>
         <caption>Сравнение технологий 3D-печати</caption>
@@ -52,33 +119,44 @@
         </tbody>
       </table>
 
+      <!-- ЧАСТЫЕ ВОПРОСЫ -->
       <h3>Частые вопросы</h3>
+
       <details name="faq" open>
         <summary>Нужна ли подготовка?</summary>
         <p>Нет, подготовка не требуется.</p>
       </details>
+
       <details name="faq">
         <summary>Сколько длится занятие?</summary>
         <p>Два часа.</p>
       </details>
+
       <details name="faq">
         <summary>Можно забрать модель?</summary>
         <p>Да, модель остаётся вам.</p>
       </details>
 
+      <!-- ФОРМА ЗАПИСИ -->
       <h3>Запись</h3>
+
       <form action="https://example.com" method="post">
         <label for="name">Имя (обязательно)</label>
-        <input type="text" id="name" name="name" autocomplete="name" required>
+        <input type="text" id="name" name="name"
+          autocomplete="name" required>
 
         <label for="email">Почта (обязательно)</label>
-        <input type="email" id="email" name="email" autocomplete="email" required>
+        <input type="email" id="email" name="email"
+          autocomplete="email" required>
 
         <label for="tel">Телефон</label>
-        <input type="tel" id="tel" name="tel" autocomplete="tel" pattern="[0-9]{11}" title="11 цифр">
+        <input type="tel" id="tel" name="tel"
+          autocomplete="tel" pattern="[0-9]{11}"
+          title="11 цифр">
 
         <label for="date">Дата</label>
-        <input type="date" id="date" name="date" min="2025-01-01">
+        <input type="date" id="date" name="date"
+          min="2025-01-01">
 
         <label for="printer">Принтер</label>
         <select id="printer" name="printer">
@@ -89,6 +167,7 @@
 
         <label for="city">Город</label>
         <input type="text" id="city" name="city" list="cities">
+
         <datalist id="cities">
           <option value="Москва">
           <option value="Санкт-Петербург">
@@ -96,12 +175,19 @@
         </datalist>
 
         <label for="message">Комментарий (макс. 200)</label>
-        <textarea id="message" name="message" maxlength="200"></textarea>
+        <textarea id="message" name="message"
+          maxlength="200"></textarea>
 
         <fieldset>
           <legend>Формат</legend>
-          <label><input type="radio" name="format" value="offline"> Очно</label>
-          <label><input type="radio" name="format" value="online"> Онлайн</label>
+          <label>
+            <input type="radio" name="format" value="offline">
+            Очно
+          </label>
+          <label>
+            <input type="radio" name="format" value="online">
+            Онлайн
+          </label>
         </fieldset>
 
         <button type="submit">Записаться</button>
@@ -109,9 +195,12 @@
     </section>
   </main>
 
-  
   <footer>
-    <p>Связаться: <a href="mailto:info@example.org">info@example.org</a> <span aria-hidden="true">★</span></p>
+    <p>
+      Связаться:
+      <a href="mailto:info@example.org">info@example.org</a>
+      <span aria-hidden="true">★</span>
+    </p>
   </footer>
 </body>
 </html>
