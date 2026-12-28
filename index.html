@@ -219,12 +219,20 @@
         <p>Выберите программу и время — форма поможет оформить обращение.</p>
       </div>
 
-      <div class="selected-slot" id="selected-slot" hidden></div>
-
-      <form id="signup-form" class="form-card" action="mailto:info@example.org" method="post" enctype="text/plain">
-        <input type="hidden" name="slot" id="slot-input" value="">
-
+      <form class="form-card" action="mailto:info@example.org" method="post" enctype="text/plain">
         <div class="form-grid">
+          <label for="slot">Выбранное занятие
+            <select id="slot" name="slot">
+              <option value="Подобрать время со мной">Помогите подобрать время</option>
+              <option value="Понедельник, 18:00–20:00">Понедельник, 18:00–20:00 — Введение в 3D-печать</option>
+              <option value="Вторник, 19:00–21:00">Вторник, 19:00–21:00 — 3D-моделирование с нуля</option>
+              <option value="Среда, 18:00–20:00">Среда, 18:00–20:00 — Печать SLA</option>
+              <option value="Пятница, 18:00–20:00">Пятница, 18:00–20:00 — От модели к детали</option>
+              <option value="Суббота, 12:00–14:00">Суббота, 12:00–14:00 — Открытая мастерская</option>
+              <option value="Суббота, 16:00–18:00">Суббота, 16:00–18:00 — Постобработка моделей</option>
+            </select>
+          </label>
+
           <label for="name">Ваше имя <span aria-hidden="true">*</span>
             <input type="text" id="name" name="name" autocomplete="name" placeholder="Например, Анна" required>
           </label>
@@ -266,11 +274,9 @@
         </label>
 
         <div class="form-actions">
-          <button class="btn" type="submit">Подготовить заявку</button>
-          <p class="form-note">Нажимая кнопку, вы сформируете письмо с данными заявки — сайт никуда не передаёт их без вашего подтверждения.</p>
+          <button class="btn" type="submit">Отправить заявку</button>
+          <p class="form-note">Кнопка откроет ваше почтовое приложение с заполненной заявкой — останется только нажать «Отправить».</p>
         </div>
-
-        <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
       </form>
     </section>
 
@@ -308,11 +314,10 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span data-year>2026</span> Мастерская 3D-моделирования и печати</p>
+      <p>© 2026 Мастерская 3D-моделирования и печати</p>
     </div>
   </footer>
 
   <a class="to-top" href="#main-content" aria-label="Вернуться к началу страницы">↑ Наверх</a>
-  <script src="script.js" defer></script>
 </body>
 </html>
