@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание занятий — 3D-мастерская в Москве</title>
+  <meta name="description" content="Расписание занятий по 3D-моделированию и 3D-печати в Москве. Выберите день, время и технологию FDM или SLA.">
+  <meta name="theme-color" content="#c6f0d2">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header site-header--compact">
+    <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="3D-мастерская — на главную">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="40" height="40"><rect width="40" height="40" rx="11" fill="#174f30"/><path d="M20 9l9 5v11l-9 6-9-6V14z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 14l9 5 9-5M20 19v12" fill="none" stroke="#c6f0d2" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand__name">3D-мастерская<small>Моделирование и печать · Москва</small></span>
+      </a>
+
+      <nav class="menu" aria-label="Основная навигация">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html">Главная</a></li>
+          <li><a class="menu__link" href="about.html">О мастерской</a></li>
+          <li><a class="menu__link" href="schedule.html" aria-current="page">Расписание</a></li>
+          <li><a class="menu__link menu__link--cta" href="index.html#signup">Записаться</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container hero hero--compact">
+      <div class="hero__content">
+        <p class="eyebrow">Расписание занятий</p>
+        <h1>Выберите день и программу</h1>
+        <p class="hero__lead">Группы проходят каждую неделю. Нажмите «Записаться» под нужным занятием — форма на главной странице откроется с уже выбранным слотом.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#slots">К занятиям</a>
+          <a class="btn btn--light" href="index.html#signup">Общая форма записи</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <div class="hero__blob" aria-hidden="true"></div>
+        <img class="hero__img hero__img--small" src="images/mascot.webp" width="960" height="960" alt="Аниме-мастерица рядом с 3D-принтером">
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-flow">
+    <section id="slots" class="section-block" aria-labelledby="slots-title">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Еженедельное расписание</p>
+          <h2 id="slots-title">Ближайшие группы</h2>
+        </div>
+        <p class="hint">Длительность каждого занятия — 2 часа</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Фильтр расписания">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Все занятия</button>
+        <button class="filter-btn" type="button" data-filter="fdm" aria-pressed="false">FDM (пластик)</button>
+        <button class="filter-btn" type="button" data-filter="sla" aria-pressed="false">SLA (смола)</button>
+        <button class="filter-btn" type="button" data-filter="evening" aria-pressed="false">Вечером</button>
+        <button class="filter-btn" type="button" data-filter="weekend" aria-pressed="false">Выходные</button>
+      </div>
+
+      <div class="schedule-cards" id="schedule-list">
+        <article class="schedule-item" data-tags="fdm evening">
+          <div class="schedule-item__when">
+            <span class="schedule-item__day">Понедельник</span>
+            <span class="schedule-item__time">18:00 – 20:00</span>
+          </div>
+          <div class="schedule-item__info">
+            <h3>Введение в 3D-печать</h3>
+            <p>Базовое занятие для новичков: устройство FDM-принтера, подготовка модели и первая печать.</p>
+            <span class="tag">FDM · Новичкам</span>
+          </div>
+          <a class="btn btn--small" href="index.html?slot=%D0%9F%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%2C%2018%3A00%E2%80%9320%3A00&amp;program=fdm#signup">Записаться</a>
+        </article>
+
+        <article class="schedule-item" data-tags="fdm evening">
+          <div class="schedule-item__when">
+            <span class="schedule-item__day">Вторник</span>
+            <span class="schedule-item__time">19:00 – 21:00</span>
+          </div>
+          <div class="schedule-item__info">
+            <h3>3D-моделирование с нуля</h3>
+            <p>Учимся собирать простые модели с нуля и экспортировать их в формат для печати.</p>
+            <span class="tag">FDM · Моделирование</span>
+          </div>
+          <a class="btn btn--small" href="index.html?slot=%D0%92%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%2C%2019%3A00%E2%80%9321%3A00&amp;program=fdm#signup">Записаться</a>
+        </article>
+
+        <article class="schedule-item" data-tags="sla evening">
+          <div class="schedule-item__when">
+            <span class="schedule-item__day">Среда</span>
+            <span class="schedule-item__time">18:00 – 20:00</span>
+          </div>
+          <div class="schedule-item__info">
+            <h3>Детализированная печать SLA</h3>
+            <p>Работа с фотополимерной смолой, поддержки и аккуратная постобработка миниатюр.</p>
+            <span class="tag">SLA · Детализация</span>
+          </div>
+          <a class="btn btn--small" href="index.html?slot=%D0%A1%D1%80%D0%B5%D0%B4%D0%B0%2C%2018%3A00%E2%80%9320%3A00&amp;program=sla#signup">Записаться</a>
+        </article>
+
+        <article class="schedule-item" data-tags="fdm evening">
+          <div class="schedule-item__when">
+            <span class="schedule-item__day">Пятница</span>
+            <span class="schedule-item__time">18:00 – 20:00</span>
+          </div>
+          <div class="schedule-item__info">
+            <h3>От модели к функциональной детали</h3>
+            <p>Как подготовить крепкую деталь, подобрать настройки и избежать типичных ошибок печати.</p>
+            <span class="tag">FDM · Практика</span>
+          </div>
+          <a class="btn btn--small" href="index.html?slot=%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D0%B0%2C%2018%3A00%E2%80%9320%3A00&amp;program=fdm#signup">Записаться</a>
+        </article>
+
+        <article class="schedule-item" data-tags="fdm sla weekend">
+          <div class="schedule-item__when">
+            <span class="schedule-item__day">Суббота</span>
+            <span class="schedule-item__time">12:00 – 14:00</span>
+          </div>
+          <div class="schedule-item__info">
+            <h3>Открытая мастерская (FDM и SLA)</h3>
+            <p>Свободный формат для своих проектов: можно прийти со своей идеей и напечатать её под присмотром мастера.</p>
+            <span class="tag">FDM + SLA · Выходной</span>
+          </div>
+          <a class="btn btn--small" href="index.html?slot=%D0%A1%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B0%2C%2012%3A00%E2%80%9314%3A00&amp;program=any#signup">Записаться</a>
+        </article>
+
+        <article class="schedule-item" data-tags="sla weekend">
+          <div class="schedule-item__when">
+            <span class="schedule-item__day">Суббота</span>
+            <span class="schedule-item__time">16:00 – 18:00</span>
+          </div>
+          <div class="schedule-item__info">
+            <h3>Постобработка и покраска моделей</h3>
+            <p>Шлифовка, обработка швов и базовая покраска напечатанных изделий для аккуратного результата.</p>
+            <span class="tag">SLA · Постобработка</span>
+          </div>
+          <a class="btn btn--small" href="index.html?slot=%D0%A1%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B0%2C%2016%3A00%E2%80%9318%3A00&amp;program=sla#signup">Записаться</a>
+        </article>
+      </div>
+
+      <p class="empty-state" id="schedule-empty" hidden>По выбранному фильтру занятий нет. Попробуйте показать все.</p>
+
+      <div class="note-box">
+        <strong>Важно:</strong> запись на конкретную дату закрывается за сутки до начала занятия. Если ни один слот не подходит, оставьте заявку через общую форму — подберём индивидуальное время.
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-schedule-title">
+      <div>
+        <h2 id="cta-schedule-title">Остались вопросы перед визитом?</h2>
+        <p>Почитайте ответы в блоке «Частые вопросы» на главной странице или узнайте больше о мастерской.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--white" href="index.html#faq">Частые вопросы</a>
+        <a class="btn btn--outline-light" href="about.html">О мастерской</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-title">3D-мастерская</p>
+        <p>Моделирование и 3D-печать для всех в Москве. Помогаем превращать идеи в реальные вещи.</p>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <p class="footer-title">Разделы</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О мастерской</a></li>
+          <li><a href="schedule.html">Расписание занятий</a></li>
+          <li><a href="index.html#signup">Запись</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-title">Связь</p>
+        <p><a class="footer-contact" href="mailto:info@example.org">info@example.org</a></p>
+        <p class="footer-muted">Москва · По предварительной записи</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Мастерская 3D-моделирования и печати</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#main-content" aria-label="Вернуться к началу страницы">↑ Наверх</a>
+  <script src="script.js" defer></script>
+</body>
+</html>

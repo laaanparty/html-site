@@ -3,57 +3,148 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>О мастерской — 3D-моделирование и печать в Москве</title>
-  <meta name="description" content="Узнайте о мастерской 3D-моделирования и печати в Москве: наша история, технологии FDM и подход к обучению.">
-  <meta name="theme-color" content="#16834a">
-
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="О мастерской 3D-моделирования и печати: оборудование, технологии FDM и SLA, история и подход к обучению.">
+  <meta name="theme-color" content="#c6f0d2">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <a class="visually-hidden" href="#main-content">Перейти к основному содержанию</a>
+  <header class="site-header site-header--compact">
+    <a class="skip-link" href="#main-content">Перейти к содержанию</a>
 
-    <h1>О мастерской</h1>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="3D-мастерская — на главную">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="40" height="40"><rect width="40" height="40" rx="11" fill="#174f30"/><path d="M20 9l9 5v11l-9 6-9-6V14z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 14l9 5 9-5M20 19v12" fill="none" stroke="#c6f0d2" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand__name">3D-мастерская<small>Моделирование и печать · Москва</small></span>
+      </a>
 
-    <nav class="menu" aria-label="Основная навигация">
-      <ul class="menu__list">
-        <li><a class="menu__link" href="index.html">Главная</a></li>
-        <li><a class="menu__link" href="about.html" aria-current="page">О мастерской</a></li>
-      </ul>
-    </nav>
+      <nav class="menu" aria-label="Основная навигация">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html">Главная</a></li>
+          <li><a class="menu__link" href="about.html" aria-current="page">О мастерской</a></li>
+          <li><a class="menu__link" href="schedule.html">Расписание</a></li>
+          <li><a class="menu__link menu__link--cta" href="index.html#signup">Записаться</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container hero hero--compact">
+      <div class="hero__content">
+        <p class="eyebrow">Знакомство с проектом</p>
+        <h1>О мастерской</h1>
+        <p class="hero__lead">Место, где цифровые модели становятся настоящими вещами — понятно, безопасно и с поддержкой мастера.</p>
+        <div class="hero__actions">
+          <a class="btn" href="schedule.html">Посмотреть расписание</a>
+          <a class="btn btn--light" href="index.html#signup">Записаться</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <div class="hero__blob" aria-hidden="true"></div>
+        <img class="hero__img hero__img--small" src="images/mascot.webp" width="960" height="960" alt="Аниме-маскот мастерской обнимает 3D-принтер">
+      </div>
+    </div>
   </header>
 
-  <main id="main-content">
-    <section aria-labelledby="about-title">
-      <h2 id="about-title">Кто мы</h2>
+  <main id="main-content" class="container main-flow">
+    <section class="section-block" aria-labelledby="who-title">
+      <div class="section-head">
+        <p class="eyebrow">Кто мы</p>
+        <h2 id="who-title">Учим печатать на практике</h2>
+      </div>
+      <p class="lead-text">Мы — мастерская 3D-моделирования и печати в Москве. С <time datetime="2023-05-15">мая 2023 года</time> помогаем новичкам сделать первые шаги в цифровом проектировании и превратить собственные идеи в реальные предметы.</p>
+      <div class="cards-grid">
+        <article class="info-card">
+          <h3>Понятный язык</h3>
+          <p>Объясняем термины и настройки без лишней теории — сразу на примере вашей модели.</p>
+        </article>
+        <article class="info-card">
+          <h3>Малые группы</h3>
+          <p>Мастер успевает подойти к каждому участнику и помочь с конкретной задачей.</p>
+        </article>
+        <article class="info-card">
+          <h3>Результат с собой</h3>
+          <p>Вы не просто слушаете лекцию, а запускаете принтер и уносите готовое изделие домой.</p>
+        </article>
+      </div>
+    </section>
 
-      <p class="lead">Мы — мастерская 3D-моделирования и печати в Москве. Помогаем новичкам сделать первые шаги в цифровом проектировании и превратить собственные идеи в реальные предметы.</p>
+    <section class="equipment-panel" aria-labelledby="tech-title">
+      <div class="equipment-panel__media">
+        <img src="images/printer.webp" width="960" height="960" loading="lazy" decoding="async" alt="3D-принтер мастерской с катушкой филамента и закрытой камерой">
+      </div>
+      <div class="equipment-panel__body">
+        <p class="eyebrow">Технологии и оборудование</p>
+        <h2 id="tech-title">FDM и SLA под разные задачи</h2>
+        <p><strong>FDM (Fused Deposition Modeling)</strong> — принтер плавит пластиковую нить и наносит её слой за слоем. Так создают прочные детали, корпуса, держатели и прототипы.</p>
+        <p><strong>SLA</strong> — жидкая фотополимерная смола отверждается светом. Эта технология даёт высокую точность и подходит для миниатюр и детализированных фигурок.</p>
+        <p class="note-box">Для первого знакомства специальная подготовка не нужна. Мы сопровождаем участников на каждом этапе.</p>
+      </div>
+    </section>
 
-      <h3>Чем мы занимаемся</h3>
-      <p>Мы знакомим посетителей с основами 3D-моделирования, помогаем подготовить цифровую модель к печати и показываем, как работает оборудование. На занятиях можно пройти путь от идеи до готового изделия.</p>
+    <section class="section-block" aria-labelledby="principles-title">
+      <div class="section-head">
+        <p class="eyebrow">Наш подход</p>
+        <h2 id="principles-title">Что можно сделать на занятии</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card">
+          <h3>Фигурка или сувенир</h3>
+          <p>Подберите или смоделируйте персонажа, брелок, значок или подарок близким.</p>
+        </article>
+        <article class="info-card">
+          <h3>Полезная деталь</h3>
+          <p>Напечатайте крепление, органайзер, корпус для электроники или редкую запчасть.</p>
+        </article>
+        <article class="info-card">
+          <h3>Прототип идеи</h3>
+          <p>Проверьте свою конструкцию в реальности и сразу найдите, что можно улучшить.</p>
+        </article>
+      </div>
+      <p class="hint">Больше о принципах 3D-печати можно прочитать в <a href="https://ru.wikipedia.org/wiki/3D-печать" target="_blank" rel="noopener noreferrer">статье «3D-печать» в Википедии</a>.</p>
+    </section>
 
-      <h3>Технологии</h3>
-      <p>Одна из технологий, с которыми мы работаем, — <span lang="en">Fused Deposition Modeling</span> (<abbr title="Fused Deposition Modeling" translate="no">FDM</abbr>). Принтер постепенно наносит расплавленный пластиковый материал слой за слоем, формируя предмет.</p>
-      <p>Также мастерская знакомит с технологией SLA, при которой изделие создаётся из жидкой фотополимерной смолы с помощью света. Она подходит для моделей с мелкими деталями.</p>
-
-      <h3>Наша история</h3>
-      <p>Мастерская открылась <time datetime="2023-05-15">15 мая 2023 года</time>. С тех пор мы помогаем начинающим пользователям осваивать 3D-печать и находить практическое применение цифровым моделям.</p>
-
-      <p class="note">Для первого знакомства с 3D-печатью не требуется специальная подготовка. Мы объясняем процесс понятным языком и сопровождаем участников на каждом этапе.</p>
-
-      <h3>Полезный источник</h3>
-      <p>Подробнее о технологиях и принципах 3D-печати можно прочитать в статье <a href="https://ru.wikipedia.org/wiki/3D-печать" target="_blank" rel="noopener noreferrer">«3D-печать» в Википедии</a>.</p>
+    <section class="cta-band" aria-labelledby="cta-about-title">
+      <div>
+        <h2 id="cta-about-title">Готовы попробовать сами?</h2>
+        <p>Выберите занятие в расписании — отдельная страница открывается без всяких блокировок.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--white" href="schedule.html">Открыть расписание</a>
+        <a class="btn btn--outline-light" href="index.html">На главную</a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>Связаться с мастерской: <a href="mailto:info@example.org">info@example.org</a></p>
-    <p><a href="index.html">Вернуться на главную</a></p>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-title">3D-мастерская</p>
+        <p>Моделирование и 3D-печать для всех в Москве. Помогаем превращать идеи в реальные вещи.</p>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <p class="footer-title">Разделы</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О мастерской</a></li>
+          <li><a href="schedule.html">Расписание занятий</a></li>
+          <li><a href="index.html#signup">Запись</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-title">Связь</p>
+        <p><a class="footer-contact" href="mailto:info@example.org">info@example.org</a></p>
+        <p class="footer-muted">Москва · По предварительной записи</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Мастерская 3D-моделирования и печати</p>
+    </div>
   </footer>
 
-  <a class="to-top" href="#main-content" aria-label="Вернуться к началу страницы">Наверх ↑</a>
+  <a class="to-top" href="#main-content" aria-label="Вернуться к началу страницы">↑ Наверх</a>
+  <script src="script.js" defer></script>
 </body>
 </html>
